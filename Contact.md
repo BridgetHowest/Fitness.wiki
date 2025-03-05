@@ -1,3 +1,3 @@
 # Welkom
 
-go [[Home]]
+go [[Home]] 🌏
